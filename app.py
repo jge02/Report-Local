@@ -11,6 +11,8 @@ import collector,report_setup,report_prepare,report_finish
 
 ROOT=Path(__file__).resolve().parent
 ENV=ROOT/".env"
+
+
 OLD=ROOT.parent/"Dify-Cloud"/".env"
 FIELDS={"DEEPSEEK_API_KEY":"DeepSeek API Key","DEEPSEEK_MODEL":"模型",
         "GH_REPOS":"仓库  ·  owner/repo","GH_AUTHOR":"GitHub 登录名","GH_TOKEN":"GitHub 只读令牌","GH_BRANCH":"分支（可选）",

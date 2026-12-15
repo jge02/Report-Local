@@ -12,7 +12,7 @@ def main(answer: str, fmt: str, slots: str, info: str, source: str, has_records:
             if not isinstance(obj,dict) or not any(k in obj for k in names):
                 raise ValueError()
         except Exception:
-            raise ValueError("模型未返回模板所需的 JSON 对象。请换用支持 JSON 的对话模型或重新运行。")
+            raise ValueError("模型未返回模板所需的 JSON 对象。请换用支持 JSON 的对话模型或重新运行 。")
         def fill(m):
             v=obj.get(m[1].strip())
             return v.strip() if isinstance(v,str) and v.strip() else "暂无记录"
